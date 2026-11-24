@@ -1,0 +1,14 @@
+# Supplied media and reference images: retain locally; rights are not cleared for public redistribution.
+/zdjecia i dzwiek/
+/Moduly/
+
+# Local review manifest (not part of the public repository).
+/.review/
+
+# Local build outputs.
+/.pio/
+/build/
+/firmware/**/build/
+*.bin
+*.elf
+*.map
