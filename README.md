@@ -61,14 +61,10 @@ The firmware expects these paths on the card:
 
 The staging copy keeps the supplied local media under `zdjecia i dzwiek/`, with `ACTORS/` and `ZDJECIA/` subfolders. Copy the *contents* into the corresponding card paths when preparing a card; the repository does not include a generated firmware image.
 
-## Public-repository and media note
-
-The `.gitignore` deliberately excludes `zdjecia i dzwiek/` and `Moduly/` from the current Git candidate. They remain in this local review copy for completeness, but the show footage, soundtrack/music, cast images, and hardware-reference images have not been rights-cleared for public redistribution. Review rights and permissions before publishing any of them; replace them with material you are entitled to redistribute if necessary. The public source candidate therefore does not contain the media required for playback.
-
 ## Candidate notes and known limitations
 
 See [the V06 candidate notes](docs/V06-candidate-notes.md) for the changes from the prior candidate and the unresolved display offset, colour, audio crackle and A/V synchronisation questions. These are explicitly unverified; the firmware changes are not a claim that those issues are fixed.
 
 ## Attribution and license
 
-The playback structure is adapted from [derdacavga/video-Player](https://github.com/derdacavga/video-Player), which is GPL-3.0 licensed. See [LICENSE](LICENSE) for the full license text and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution. The GPL license for firmware code does **not** grant rights to the Stargate footage, music, actor images, or other media kept locally.
+The playback structure is adapted from [derdacavga/video-Player](https://github.com/derdacavga/video-Player), which is GPL-3.0 licensed. See [LICENSE](LICENSE) for the full license text and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution.
