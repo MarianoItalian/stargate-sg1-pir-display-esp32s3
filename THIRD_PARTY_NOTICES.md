@@ -10,4 +10,3 @@ The upstream project and its authors retain their original copyrights. This proj
 
 ## Local media
 
-The local-only media files are not covered by the firmware's GPL license. Their ownership, permissions and redistribution rights have not been verified. They are excluded from the current public Git candidate; see the repository README before considering any media publication.
